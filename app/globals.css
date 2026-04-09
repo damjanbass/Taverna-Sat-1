@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  /* Color Palette */
+  --color-ivory:      #FAFAF8;
+  --color-cream:      #F4EDE3;
+  --color-sand:       #E8E0D5;
+  --color-charcoal:   #1C1917;
+  --color-charcoal-2: #292524;
+  --color-gold:       #BFA275;
+  --color-gold-light: #D4B896;
+  --color-muted:      #78716C;
+  --color-border:     #D6CABB;
+
+  /* Fonts */
+  --font-display: var(--font-cormorant), 'Georgia', serif;
+  --font-body:    var(--font-dm-sans), 'Helvetica Neue', sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--color-ivory);
+  --color-foreground: var(--color-charcoal);
+  --font-sans: var(--font-body);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
+::-webkit-scrollbar-thumb { background: var(--color-gold); border-radius: 3px; }
+
+/* Selection */
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ivory);
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Fade-in animation keyframe */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Hide scrollbar (cross-browser) */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+

@@ -1,0 +1,156 @@
+{
+  "categories": [
+    {
+      "id": "sandwiches",
+      "label": "Sendviči",
+      "items": [
+        {
+          "id": "s1",
+          "name": "Crispy Chicken Club",
+          "description": "Hrskavo panirano pile, sveža zelena salata, paradajz, kiseli krastavčić, domaći majonez.",
+          "price": 890,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "s2",
+          "name": "Prosciutto & Brie",
+          "description": "Tanki listovi pršuta, krem bri sir, rukola, med, hrskava ciabatta.",
+          "price": 980,
+          "currency": "RSD",
+          "badge": "Chef's Pick"
+        },
+        {
+          "id": "s3",
+          "name": "Tuna Melt",
+          "description": "Mediteranski tunjevina mix, kapar, origano, gratinirani čedar na tost hlebu.",
+          "price": 850,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "s4",
+          "name": "Veggie Bliss",
+          "description": "Pečena paprika, humus, avokado, špinat, sušeni paradajz, focaccia.",
+          "price": 790,
+          "currency": "RSD",
+          "badge": "Vegan"
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "label": "Burgeri",
+      "items": [
+        {
+          "id": "b1",
+          "name": "Sat Classic",
+          "description": "180g domaća juneća pljeskavica, brioche, cheddar, salata, paradajz, domaći ketchup.",
+          "price": 1090,
+          "currency": "RSD",
+          "badge": "Signature"
+        },
+        {
+          "id": "b2",
+          "name": "Truffle & Mushroom",
+          "description": "Juneći patty, karamelizovani luk, pečurke, tartufo majonez, brioche pecivo.",
+          "price": 1290,
+          "currency": "RSD",
+          "badge": "Chef's Pick"
+        },
+        {
+          "id": "b3",
+          "name": "BBQ Bacon",
+          "description": "Dvostruki patty, hrskava slanina, BBQ sos, nacho čips, kisele crvenkapice.",
+          "price": 1190,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "b4",
+          "name": "Spicy Sriracha",
+          "description": "Pileći patty mariniran u sriracha sosu, jalapeño, rukola, azijski kimchi sos.",
+          "price": 1050,
+          "currency": "RSD",
+          "badge": "Spicy"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "label": "Pizza",
+      "items": [
+        {
+          "id": "p1",
+          "name": "Margherita Classica",
+          "description": "San Marzano paradajz sos, fior di latte mozzarella, svež bosiljak, ekstra devičansko maslinovo ulje.",
+          "price": 890,
+          "currency": "RSD",
+          "badge": "Vegetarian"
+        },
+        {
+          "id": "p2",
+          "name": "Quattro Stagioni",
+          "description": "Šunka, artičoke, masline, šampinjoni, quattro formaggi baza.",
+          "price": 1090,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "p3",
+          "name": "Sat Special",
+          "description": "Pančeta, karamelizovani luk, gorgonzola, orasi, med, rukola.",
+          "price": 1190,
+          "currency": "RSD",
+          "badge": "Signature"
+        },
+        {
+          "id": "p4",
+          "name": "Capricciosa",
+          "description": "Paradajz sos, šunka, pečurke, masline, mozzarella.",
+          "price": 990,
+          "currency": "RSD",
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "label": "Piće",
+      "items": [
+        {
+          "id": "d1",
+          "name": "Domaća limonada",
+          "description": "Sveže ceđen limun, nana, med, gazirana voda.",
+          "price": 390,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "d2",
+          "name": "Craft pivo",
+          "description": "Selekcija lokalnih craft pivara — pitajte konobara za današnju ponudu.",
+          "price": 490,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "d3",
+          "name": "Domaće vino čaša",
+          "description": "Bela ili crvena — selekcija srpskih vinara, sezonska ponuda.",
+          "price": 390,
+          "currency": "RSD",
+          "badge": ""
+        },
+        {
+          "id": "d4",
+          "name": "Cold Brew",
+          "description": "Polako ekstrahovana kafa, 18 sati. Ledeni, glatki, intenzivni ukus.",
+          "price": 350,
+          "currency": "RSD",
+          "badge": ""
+        }
+      ]
+    }
+  ]
+}

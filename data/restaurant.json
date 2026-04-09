@@ -1,0 +1,18 @@
+{
+  "name": "Taverna Sat",
+  "tagline": "Good food, great vibes.",
+  "description": "A cozy restaurant and bar nestled on the Danube quay in Novi Sad. We craft gourmet burgers, artisan pizzas, and inspired sandwiches — served with care and enjoyed with friends.",
+  "address": "Kej žrtava racije 2, Novi Sad, Serbia",
+  "phone": "+381 21 557800",
+  "email": "info@tavernasat.rs",
+  "instagram": "https://www.instagram.com/tavernasat/",
+  "hours": [
+    { "label": "Ponedeljak",  "time": "08:00 – 23:00" },
+    { "label": "Utorak",      "time": "08:00 – 23:00" },
+    { "label": "Sreda",       "time": "08:00 – 23:00" },
+    { "label": "Četvrtak",    "time": "08:00 – 23:00" },
+    { "label": "Petak",       "time": "08:00 – 01:00" },
+    { "label": "Subota",      "time": "08:00 – 01:00" },
+    { "label": "Nedelja",     "time": "08:00 – 23:00" }
+  ]
+}
